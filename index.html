@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MacableTech - Professional cyber cafe services in Likoni. Government services, printing, scanning, passport photos, cybersecurity, and digital solutions.">
+    <meta name="keywords" content="cyber cafe Likoni, KRA PIN, eCitizen, NTSA, HELB, printing services, scanning, passport photos, cybersecurity">
+    <meta name="author" content="MacableTech">
+    <title>MacableTech | Cyber Cafe & Digital Services - Likoni</title>
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Formspree Ajax -->
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    
+    <!-- Tawk.to Live Chat Script -->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function() {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6a03b6d96a19e61c35985c20/1jof84h13';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="announcementBar">
+        <p>🎉 SPECIAL OFFER: 20% off on all printing services this week! 🎉</p>
+        <button class="close-announcement">&times;</button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1><i class="fas fa-laptop-code"></i> MacableTech</h1>
+                    <p><i class="fas fa-print"></i> <i class="fas fa-shield-alt"></i> Cyber Cafe & Digital Services</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#services" class="nav-link"><i class="fas fa-concierge-bell"></i> Services</a></li>
+                    <li><a href="#online" class="nav-link"><i class="fas fa-globe"></i> Online Services</a></li>
+                    <li><a href="#testimonials" class="nav-link"><i class="fas fa-star"></i> Reviews</a></li>
+                    <li><a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Dark Mode Toggle Button -->
+    <button id="darkModeToggle" class="dark-mode-btn">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Your Trusted Cyber Cafe in <span class="highlight">Likoni</span></h2>
+                    <h3>Government Services • Printing • Digital Solutions</h3>
+                    <p>Professional KRA, eCitizen, NTSA, HELB services, document printing, passport photos, and cybersecurity solutions. Fast, reliable, and confidential.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Our Services</a>
+                        <a href="#online" class="btn btn-secondary">Online Services</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-print"></i>
+                    <i class="fas fa-scanner"></i>
+                    <i class="fas fa-passport"></i>
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive digital & documentation solutions</p>
+            </div>
+            
+            <!-- Service Search Bar -->
+            <div class="service-search">
+                <i class="fas fa-search"></i>
+                <input type="text" id="serviceSearch" placeholder="Search for a service...">
+            </div>
+            
+            <!-- Print Button -->
+            <div class="print-btn-container">
+                <button id="printServices" class="print-btn"><i class="fas fa-print"></i> Print Services</button>
+            </div>
+            
+            <!-- Government & Digital Services -->
+            <div class="service-category">
+                <h3 class="category-title"><i class="fas fa-landmark"></i> Key Government & Digital Services</h3>
+                <div class="services-grid">
+                    <div class="service-card" style="background: linear-gradient(135deg, #e8f0ff, #d4e4ff);">
+                        <i class="fas fa-file-invoice-dollar" style="color: #1e40af;"></i>
+                        <h3>KRA Services</h3>
+                        <p>PIN registration, returns filing, tax compliance certificates (TCC), and email updates.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #e0f2fe, #bae6fd);">
+                        <i class="fas fa-globe" style="color: #0d9488;"></i>
+                        <h3>eCitizen Services</h3>
+                        <p>Passport applications, birth certificate applications, and police clearance (Good Conduct).</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #fef3c7, #fde68a);">
+                        <i class="fas fa-car" style="color: #b45309;"></i>
+                        <h3>NTSA / TIMS</h3>
+                        <p>Smart Driving License application, vehicle search, logbook transfer, and inspection booking.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #dcfce7, #bbf7d0);">
+                        <i class="fas fa-graduation-cap" style="color: #15803d;"></i>
+                        <h3>HELB Services</h3>
+                        <p>Account creation and loan applications for students.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #fce7f3, #fbcfe8);">
+                        <i class="fas fa-building" style="color: #be185d;"></i>
+                        <h3>Business Services</h3>
+                        <p>Company registration, business permits, and AGPO certificates.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #ede9fe, #ddd6fe);">
+                        <i class="fas fa-notes-medical" style="color: #6d28d9;"></i>
+                        <h3>NSSF / NHIF</h3>
+                        <p>Returns filing and compliance services.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #ffedd5, #fed7aa);">
+                        <i class="fas fa-university" style="color: #9a3412;"></i>
+                        <h3>KUCCPS & KNEC</h3>
+                        <p>University placement applications and KNEC result checking.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Documentation & Printing Services -->
+            <div class="service-category">
+                <h3 class="category-title"><i class="fas fa-print"></i> Documentation & Printing Services</h3>
+                <div class="services-grid">
+                    <div class="service-card" style="background: linear-gradient(135deg, #e0f2fe, #bae6fd);">
+                        <i class="fas fa-print" style="color: #0284c7;"></i>
+                        <h3>Printing & Scanning</h3>
+                        <p>Colored and black & white printing, photocopying, and high-resolution scanning.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #fef3c7, #fde68a);">
+                        <i class="fas fa-book" style="color: #d97706;"></i>
+                        <h3>Document Finishing</h3>
+                        <p>Laminating, spiral binding, and hard cover binding for professional presentation.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #dcfce7, #bbf7d0);">
+                        <i class="fas fa-keyboard" style="color: #16a34a;"></i>
+                        <h3>Professional Typing</h3>
+                        <p>CV writing, cover letters, academic research, and proposal writing services.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photography & Electronic Services -->
+            <div class="service-category">
+                <h3 class="category-title"><i class="fas fa-camera"></i> Photography & Electronic Services</h3>
+                <div class="services-grid">
+                    <div class="service-card" style="background: linear-gradient(135deg, #fce7f3, #fbcfe8);">
+                        <i class="fas fa-passport" style="color: #db2777;"></i>
+                        <h3>Passport Photos</h3>
+                        <p>Instant passport and visa photo shooting with proper specifications.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #ede9fe, #ddd6fe);">
+                        <i class="fas fa-mobile-alt" style="color: #7c3aed;"></i>
+                        <h3>Media Transfer</h3>
+                        <p>Printing images from phones or memory cards with quick turnaround.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #e0f2fe, #bae6fd);">
+                        <i class="fas fa-laptop" style="color: #0891b2;"></i>
+                        <h3>Online Applications</h3>
+                        <p>Job applications, school admissions, and online form filling assistance.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cybersecurity Services -->
+            <div class="service-category">
+                <h3 class="category-title"><i class="fas fa-shield-alt"></i> Cybersecurity Services</h3>
+                <div class="services-grid">
+                    <div class="service-card" style="background: linear-gradient(135deg, #dcfce7, #bbf7d0);">
+                        <i class="fas fa-shield-virus" style="color: #166534;"></i>
+                        <h3>Penetration Testing</h3>
+                        <p>Security audits conducted by specialized firms to secure digital assets.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #fef3c7, #fde68a);">
+                        <i class="fas fa-search" style="color: #b45309;"></i>
+                        <h3>Forensics & Security</h3>
+                        <p>Mobile forensics and network security assessment services.</p>
+                    </div>
+                    <div class="service-card" style="background: linear-gradient(135deg, #e8f0ff, #d4e4ff);">
+                        <i class="fas fa-network-wired" style="color: #1e40af;"></i>
+                        <h3>Network Assessment</h3>
+                        <p>Professional network security evaluation and recommendations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Services Section -->
+    <section id="online" class="online-services">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-globe"></i> Online Services</h2>
+                <p>Request services online and pay securely</p>
+            </div>
+            
+            <div class="online-grid">
+                <div class="online-form-container">
+                    <h3><i class="fas fa-clipboard-list"></i> Request a Service</h3>
+                    <div data-fs-success class="form-success" style="display: none;">
+                        <i class="fas fa-check-circle"></i> Thank you! Your request has been submitted. We will contact you within 30 minutes.
+                    </div>
+                    <div data-fs-error class="form-error" style="display: none;">
+                        <i class="fas fa-exclamation-circle"></i> There was an error submitting your request. Please try again.
+                    </div>
+                    
+                    <form id="onlineServiceForm" action="https://formspree.io/f/mbdwblpe" method="POST">
+                        <input type="hidden" name="_subject" value="NEW ONLINE SERVICE REQUEST - MacableTech">
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" name="Full Name" id="fullName" required placeholder="Enter your full name" data-fs-field>
+                            <span data-fs-error="Full Name"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-phone-alt"></i> Phone Number *</label>
+                            <input type="tel" name="Phone Number" id="phoneNumber" required placeholder="0712345678" data-fs-field>
+                            <span data-fs-error="Phone Number"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email Address</label>
+                            <input type="email" name="Email" id="emailAddress" placeholder="youremail@example.com" data-fs-field>
+                            <span data-fs-error="Email"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-tasks"></i> Select Service Category *</label>
+                            <select name="Service Category" id="serviceCategory" required data-fs-field>
+                                <option value="">-- Select a category --</option>
+                                <option value="KRA Services">KRA Services (PIN, Returns, TCC)</option>
+                                <option value="eCitizen Services">eCitizen Services (Passport, Birth Cert, Good Conduct)</option>
+                                <option value="NTSA/TIMS Services">NTSA/TIMS Services (Driving License, Logbook)</option>
+                                <option value="HELB Services">HELB Services (Account, Loans)</option>
+                                <option value="Business Services">Business Services (Registration, Permits, AGPO)</option>
+                                <option value="NSSF/NHIF Services">NSSF/NHIF Services</option>
+                                <option value="Printing/Scanning">Printing & Scanning</option>
+                                <option value="Document Finishing">Document Finishing (Binding, Lamination)</option>
+                                <option value="Typing Services">Typing Services (CV, Letters, Research)</option>
+                                <option value="Passport Photos">Passport Photos</option>
+                                <option value="Online Applications">Online Applications (Jobs, Schools)</option>
+                                <option value="Cybersecurity">Cybersecurity Services</option>
+                                <option value="Other">Other Services</option>
+                            </select>
+                            <span data-fs-error="Service Category"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-align-left"></i> Service Details *</label>
+                            <textarea name="Service Details" id="serviceDetails" rows="4" required placeholder="Describe what you need help with..." data-fs-field></textarea>
+                            <span data-fs-error="Service Details"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-paperclip"></i> Upload Document (Optional)</label>
+                            <input type="file" name="attachment" id="fileUpload" accept=".pdf,.doc,.docx,.jpg,.png">
+                            <small>Max 5MB. Accepts PDF, DOC, JPG, PNG</small>
+                        </div>
+                        
+                        <!-- File Preview -->
+                        <div id="filePreview" class="file-preview" style="display: none;">
+                            <i class="fas fa-file-pdf"></i>
+                            <span id="fileName"></span>
+                            <button type="button" id="removeFile"><i class="fas fa-times"></i></button>
+                        </div>
+                        
+                        <!-- Booking Calendar -->
+                        <div class="booking-calendar">
+                            <h4><i class="fas fa-calendar-alt"></i> Book an Appointment (Optional)</h4>
+                            <input type="date" id="bookingDate" name="Booking Date">
+                            <select id="bookingTime" name="Booking Time">
+                                <option value="">Select Time</option>
+                                <option value="9:00 AM">9:00 AM</option>
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="11:00 AM">11:00 AM</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="2:00 PM">2:00 PM</option>
+                                <option value="3:00 PM">3:00 PM</option>
+                                <option value="4:00 PM">4:00 PM</option>
+                                <option value="5:00 PM">5:00 PM</option>
+                            </select>
+                        </div>
+                        
+                        <!-- PAYMENT SECTION -->
+                        <div class="form-group payment-section">
+                            <label><i class="fas fa-credit-card"></i> Payment Method *</label>
+                            <div class="payment-options">
+                                <label class="payment-option">
+                                    <input type="radio" name="Payment Method" value="M-Pesa (Till: 8835590 - Omari Mawaya)" required data-fs-field>
+                                    <div class="payment-card">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <strong>M-Pesa</strong>
+                                        <span>Pay via M-Pesa</span>
+                                    </div>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="Payment Method" value="Bank Transfer (Co-op PayBill: 400200, Acc: 01100226275001)" data-fs-field>
+                                    <div class="payment-card">
+                                        <i class="fas fa-university"></i>
+                                        <strong>Bank Transfer</strong>
+                                        <span>Direct bank deposit</span>
+                                    </div>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="Payment Method" value="Cash on Pickup" data-fs-field>
+                                    <div class="payment-card">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                        <strong>Cash on Pickup</strong>
+                                        <span>Pay when you collect</span>
+                                    </div>
+                                </label>
+                            </div>
+                            <span data-fs-error="Payment Method"></span>
+                        </div>
+
+                        <div id="mpesaDetails" class="payment-details" style="display: none;">
+                            <div class="payment-info-box">
+                                <i class="fas fa-mobile-alt"></i>
+                                <div>
+                                    <strong>M-Pesa Payment Instructions:</strong>
+                                    <p>1. Go to M-Pesa > Lipa na M-Pesa > <strong>Buy Goods & Services (Till Number)</strong></p>
+                                    <p>2. Enter Till Number: <strong style="color: #2563eb; font-size: 1.1rem;">8835590</strong></p>
+                                    <p>3. Business Name: <strong>Omari Mawaya</strong></p>
+                                    <p>4. Enter Amount (we'll confirm service cost via call)</p>
+                                    <p>5. Enter M-Pesa PIN and confirm</p>
+                                    <small>Keep the M-Pesa confirmation message for reference.</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="bankDetails" class="payment-details" style="display: none;">
+                            <div class="payment-info-box">
+                                <i class="fas fa-university"></i>
+                                <div>
+                                    <strong>Bank Transfer Payment Instructions:</strong>
+                                    <p><strong>Bank:</strong> Co-operative Bank</p>
+                                    <p><strong>PayBill Number:</strong> <strong style="color: #2563eb;">400200</strong></p>
+                                    <p><strong>Account Number:</strong> <strong style="color: #2563eb;">01100226275001</strong></p>
+                                    <p><strong>Account Name:</strong> Omari Mawaya</p>
+                                    <small>After transfer, send screenshot to our WhatsApp for confirmation.</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar-alt"></i> Preferred Contact Method</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="Preferred Contact" value="Phone Call" checked data-fs-field> <i class="fas fa-phone"></i> Phone Call</label>
+                                <label><input type="radio" name="Preferred Contact" value="WhatsApp" data-fs-field> <i class="fab fa-whatsapp"></i> WhatsApp</label>
+                                <label><input type="radio" name="Preferred Contact" value="Email" data-fs-field> <i class="fas fa-envelope"></i> Email</label>
+                            </div>
+                        </div>
+                        
+                        <div class="terms-checkbox">
+                            <label>
+                                <input type="checkbox" name="Terms Accepted" id="termsCheckbox" required data-fs-field>
+                                I agree to the <a href="#" id="termsLink">terms and conditions</a> and confirm the information provided is accurate.
+                            </label>
+                            <span data-fs-error="Terms Accepted"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit" data-fs-submit-btn>
+                            <i class="fas fa-paper-plane"></i> Submit Request
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="online-info">
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Fast Response</h3>
+                        <p>We respond to online requests within 30 minutes during business hours</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Secure & Confidential</h3>
+                        <p>Your documents and personal information are handled with utmost privacy</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fab fa-whatsapp"></i>
+                        <h3>WhatsApp Support</h3>
+                        <p>Chat with us directly on WhatsApp for quick assistance</p>
+                        <a href="https://wa.me/254758558755" class="whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Chat Now
+                        </a>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-truck"></i>
+                        <h3>Delivery Available</h3>
+                        <p>Document delivery service available within Likoni area (small fee applies)</p>
+                    </div>
+                    <div class="info-card payment-info">
+                        <i class="fas fa-credit-card"></i>
+                        <h3>Accepted Payments</h3>
+                        <p><i class="fas fa-mobile-alt"></i> M-Pesa Till: <strong>8835590</strong> (Omari Mawaya)</p>
+                        <p><i class="fas fa-university"></i> Co-op Bank PayBill: <strong>400200</strong> | Acc: <strong>01100226275001</strong></p>
+                        <p><i class="fas fa-money-bill-wave"></i> Cash on Pickup</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-star"></i> What Our Customers Say</h2>
+                <p>Trusted by the Likoni community</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"MacableTech helped me get my passport application done quickly. Very professional service!"</p>
+                    <h4>- Sarah M.</h4>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Best cyber cafe in Likoni! Fast printing and very helpful staff. Highly recommended."</p>
+                    <h4>- John K.</h4>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Their online service request system is so convenient. Got my documents delivered to my doorstep!"</p>
+                    <h4>- Amina O.</h4>
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About MacableTech</h2>
+                    <p>MacableTech is your premier cyber cafe located in the heart of <strong>Likoni</strong>. We've been serving the community with dedication and professionalism, ensuring all your digital and document needs are met with excellence.</p>
+                    <p>Our mission is to provide fast, reliable, and affordable cyber services to students, professionals, and businesses in Likoni and beyond. We specialize in government digital services, document processing, and cybersecurity solutions using modern equipment and high-quality standards.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Open Mon-Sat: 8AM - 8PM</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Fast Service</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-smile"></i>
+                            <span>Friendly Staff</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-lock"></i>
+                            <span>Confidential</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any inquiries</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Likoni, Mombasa, Kenya</p>
+                            <p>(Near Likoni Ferry Terminal)</p>
+                            <a href="https://maps.google.com/?q=Likoni+Ferry+Mombasa" target="_blank" class="map-link">
+                                <i class="fas fa-directions"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Phone / WhatsApp</h3>
+                            <p><a href="tel:+254758558755">+254 758 558 755</a></p>
+                            <p><a href="https://wa.me/254758558755" target="_blank">Chat on WhatsApp</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:omarimawaya02@gmail.com">omarimawaya02@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Working Hours</h3>
+                            <p>Monday - Saturday: 8:00 AM - 8:00 PM</p>
+                            <p>Sunday: Closed</p>
+                            <span class="status-badge open" id="statusBadge">
+                                <i class="fas fa-circle"></i> Checking...
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <!-- WhatsApp Templates -->
+                    <div class="whatsapp-templates">
+                        <h4><i class="fab fa-whatsapp"></i> Quick WhatsApp Messages</h4>
+                        <div class="template-buttons">
+                            <button data-msg="Hello MacableTech, I need help with KRA PIN registration. Please assist.">📄 KRA PIN Help</button>
+                            <button data-msg="Hello MacableTech, I want to apply for a passport through eCitizen. What do I need?">🛂 Passport Application</button>
+                            <button data-msg="Hello MacableTech, I need printing services. Can you help?">🖨️ Printing Services</button>
+                            <button data-msg="Hello MacableTech, I have a question about your services.">❓ General Inquiry</button>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" id="facebook-link" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon" id="twitter-link" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon" id="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <p class="social-note"><i class="fas fa-info-circle"></i> Social media links coming soon!</p>
+                    </div>
+                    
+                    <!-- Newsletter -->
+                    <div class="newsletter">
+                        <h4><i class="fas fa-envelope-open-text"></i> Subscribe to our Newsletter</h4>
+                        <p>Get updates on new services and promotions</p>
+                        <form action="https://formspree.io/f/mbdwblpe" method="POST" class="newsletter-form">
+                            <input type="hidden" name="_subject" value="Newsletter Signup - MacableTech">
+                            <input type="email" name="Email" placeholder="Your email address" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <div data-fs-success class="form-success" style="display: none;">
+                        <i class="fas fa-check-circle"></i> Message sent successfully! We will respond shortly.
+                    </div>
+                    <div data-fs-error class="form-error" style="display: none;">
+                        <i class="fas fa-exclamation-circle"></i> Error sending message. Please try again.
+                    </div>
+                    
+                    <form id="contactForm" action="https://formspree.io/f/mbdwblpe" method="POST">
+                        <input type="hidden" name="_subject" value="New Contact Message - MacableTech">
+                        <input type="text" name="Name" placeholder="Your Name" required data-fs-field>
+                        <span data-fs-error="Name"></span>
+                        <input type="email" name="Email" placeholder="Your Email" required data-fs-field>
+                        <span data-fs-error="Email"></span>
+                        <input type="tel" name="Phone" placeholder="Your Phone" data-fs-field>
+                        <textarea name="Message" placeholder="Your Message" rows="5" required data-fs-field></textarea>
+                        <span data-fs-error="Message"></span>
+                        <button type="submit" class="btn btn-primary" data-fs-submit-btn>Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms Modal -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-file-contract"></i> Terms & Conditions</h2>
+            <div class="modal-body">
+                <h3>1. Service Agreement</h3>
+                <p>MacableTech agrees to provide the requested services as described on our website. All services are subject to availability and confirmation.</p>
+                <h3>2. Payment Terms</h3>
+                <p><strong>M-Pesa:</strong> Payment must be confirmed before service delivery. Send payment to Till Number 8835590 (Omari Mawaya).</p>
+                <p><strong>Bank Transfer:</strong> Payment must reflect in our account before service delivery. Co-operative Bank PayBill 400200, Account: 01100226275001 (Omari Mawaya). Screenshot required for confirmation.</p>
+                <p><strong>Cash on Pickup:</strong> Full payment required at time of document collection.</p>
+                <h3>3. Refund Policy</h3>
+                <p>Refunds are issued only if MacableTech fails to deliver the requested service. Processing fees are non-refundable.</p>
+                <h3>4. Delivery Timeline</h3>
+                <p>Standard delivery: 24-48 hours after payment confirmation. Expedited services available at extra cost.</p>
+                <h3>5. Privacy Policy</h3>
+                <p>Your personal information and documents are kept confidential and never shared with third parties.</p>
+                <h3>6. Limitation of Liability</h3>
+                <p>MacableTech is not liable for delays caused by third-party systems (eCitizen, KRA, NTSA, etc.).</p>
+                <h3>7. Contact Information</h3>
+                <p>For any issues: Call +254 758 558 755 or email omarimawaya02@gmail.com</p>
+            </div>
+            <button class="btn btn-primary close-modal-btn">I Understand</button>
+        </div>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div id="feedbackModal" class="modal">
+        <div class="modal-content feedback-content">
+            <span class="close-feedback">&times;</span>
+            <h3><i class="fas fa-comment-dots"></i> Rate Your Experience</h3>
+            <div class="feedback-stars">
+                <i class="far fa-star" data-rating="1"></i>
+                <i class="far fa-star" data-rating="2"></i>
+                <i class="far fa-star" data-rating="3"></i>
+                <i class="far fa-star" data-rating="4"></i>
+                <i class="far fa-star" data-rating="5"></i>
+            </div>
+            <textarea id="feedbackMessage" placeholder="Tell us about your experience..." rows="3"></textarea>
+            <button class="btn btn-primary submit-feedback">Submit Feedback</button>
+        </div>
+    </div>
+
+    <!-- Share Section -->
+    <div class="share-section">
+        <h4>Share MacableTech</h4>
+        <div class="share-buttons">
+            <button onclick="shareOnFacebook()" class="share-btn facebook"><i class="fab fa-facebook-f"></i></button>
+            <button onclick="shareOnTwitter()" class="share-btn twitter"><i class="fab fa-twitter"></i></button>
+            <button onclick="shareOnWhatsApp()" class="share-btn whatsapp-share"><i class="fab fa-whatsapp"></i></button>
+            <button onclick="copyPageLink()" class="share-btn copy"><i class="fas fa-link"></i></button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>MacableTech</h3>
+                    <p>Your trusted cyber cafe in Likoni</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home"><i class="fas fa-home"></i> Home</a>
+                    <a href="#services"><i class="fas fa-concierge-bell"></i> Services</a>
+                    <a href="#online"><i class="fas fa-globe"></i> Online Services</a>
+                    <a href="#testimonials"><i class="fas fa-star"></i> Reviews</a>
+                    <a href="#about"><i class="fas fa-info-circle"></i> About</a>
+                    <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+                </div>
+                <div class="visit-counter">
+                    <i class="fas fa-eye"></i> 
+                    <span id="visitCount">Loading...</span> visitors
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2026 MacableTech. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/254758558755" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Chat with us</span>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
